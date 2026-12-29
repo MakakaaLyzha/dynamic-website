@@ -1,0 +1,31 @@
+@media(prefers-reduced-motion:no-preference){
+ .needle {transform-origin:416px 181px;animation:drop 1.4s cubic-bezier(.44,.07,.63,1) both}
+ .spin {animation:spin 4s linear 1.4s infinite}
+ .crawl {animation:run 10s linear 1.4s infinite}
+ .grooves {animation:spin 16s linear 1.4s infinite}
+ .marks {transform-origin:50% 12.6%;animation:level .38s ease-in-out 1.4s infinite alternate}
+ .rail {animation:slide 4.5s cubic-bezier(.42,0,.2,1) 1.4s infinite alternate}
+ .hit {animation:kick 480ms steps(2,end) var(--offset) infinite}
+ .hit:nth-child(3n){animation-direction:reverse;animation-duration:360ms}
+ .swell {animation:drift 14s linear infinite}
+ .swell:nth-child(2){animation-direction:reverse}
+ .spark:nth-child(3n) path {animation:spin 12s linear infinite}
+ .spark:is(:hover,:focus,:active) path {animation:spin 1s linear infinite}
+}
+@media(prefers-reduced-motion:reduce){.flow{display:none}}
+@keyframes spin {to{transform:rotate(1turn)}}
+@keyframes level {to{transform:scaleY(.66)}}
+@keyframes drop {0%,15%{transform:rotate(8deg)}100%{transform:rotate(0)}}
+@keyframes run {to{transform:translateX(-395px)}}
+@keyframes slide {to{transform:translate(46cqw,-14.25%)}}
+@keyframes drift {to{transform:translateX(-410px)}}
+@keyframes kick {
+ 0%,100%{transform:translate(0,0)}
+ 8%{transform:translate(-1px,-10px) scale(1.08,1.32) rotate(-5deg)}
+ 17%{transform:translate(1px,4px) scale(.93,.78)}
+ 25%,72%{transform:translate(-1px,-2px) scaleY(1.08)}
+ 40%,80%{transform:translate(1px,2px)}
+ 52%{transform:translate(0,-6px) scaleY(1.18) rotate(4deg)}
+ 60%{transform:translate(-1px,3px) scaleY(.9)}
+}
+
