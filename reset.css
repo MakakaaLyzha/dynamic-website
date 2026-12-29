@@ -1,0 +1,21 @@
+﻿*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: #050b09;
+    color: #ffcb77;
+}
+
+img,
+svg {
+    display: block;
+    max-width: 100%;
+}
